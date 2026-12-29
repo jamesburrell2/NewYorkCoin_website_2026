@@ -310,6 +310,8 @@ body:has(a:hover,button:hover) .c-ring{width:56px;height:56px;background:color-m
   .about-mini-row{flex-direction:column}
   .foot-grid{grid-template-columns:1fr}
 }
+/* Long addresses must not widen the page on phones */
+.spec-table td{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -359,7 +361,7 @@ body:has(a:hover,button:hover) .c-ring{width:56px;height:56px;background:color-m
     <li><a href="#wallets"   class="nl">Wallets</a></li>
     <li><a href="#community" class="nl">Community</a></li>
     <li><a href="https://explorer.paywith.nyc" target="_blank" class="nl nav-cta">Explorer</a></li>
-    <li><a href="https://github.com/NewYorkCoinNYC/newyorkcoin" target="_blank" class="nl nav-cta">GitHub</a></li>
+    <li><a href="https://github.com/jamesburrell2/newyorkcoin_v2" target="_blank" class="nl nav-cta">GitHub</a></li>
   </ul>
   <button class="menu-btn" id="mbtn" aria-label="Menu"><span></span><span></span><span></span></button>
 </nav>
@@ -407,7 +409,7 @@ body:has(a:hover,button:hover) .c-ring{width:56px;height:56px;background:color-m
       <div class="ticker-dot"></div><span>Zero Transaction Fees</span>
       <div class="ticker-dot"></div><span>Scrypt Proof-of-Work</span>
       <div class="ticker-dot"></div><span>Since 2014</span>
-      <div class="ticker-dot"></div><span>Anonymous &amp; Decentralized</span>
+      <div class="ticker-dot"></div><span>Secure &amp; Decentralized</span>
       <div class="ticker-dot"></div><span>20× Faster Than Bitcoin</span>
       <div class="ticker-dot"></div><span>5× Faster Than Litecoin</span>
       <div class="ticker-dot"></div><span>Open Source</span>
@@ -419,7 +421,7 @@ body:has(a:hover,button:hover) .c-ring{width:56px;height:56px;background:color-m
       <div class="ticker-dot"></div><span>Zero Transaction Fees</span>
       <div class="ticker-dot"></div><span>Scrypt Proof-of-Work</span>
       <div class="ticker-dot"></div><span>Since 2014</span>
-      <div class="ticker-dot"></div><span>Anonymous &amp; Decentralized</span>
+      <div class="ticker-dot"></div><span>Secure &amp; Decentralized</span>
       <div class="ticker-dot"></div><span>20× Faster Than Bitcoin</span>
       <div class="ticker-dot"></div><span>5× Faster Than Litecoin</span>
       <div class="ticker-dot"></div><span>Open Source</span>
@@ -467,8 +469,8 @@ body:has(a:hover,button:hover) .c-ring{width:56px;height:56px;background:color-m
         <p class="sec-sub reveal" style="margin-bottom:1.1rem">NewYorkCoin launched March 6, 2014 — a Litecoin fork designed from day one to be lightning-fast and completely fee-free. No ICO. No pre-mine. Pure, open-source, community-driven cryptocurrency.</p>
         <p class="reveal" style="color:var(--text-muted);line-height:1.82;font-size:var(--tx-base);max-width:50ch">In 2017, a volunteer development team committed to realizing NYC's full potential as a global, permission-less, zero-fee payment solution — establishing the New York Coin Center to lead the effort. Today, that mission continues with a full modernization of the codebase and wallet ecosystem.</p>
         <div class="about-mini-row reveal">
-          <div class="mini-stat"><div class="mini-num">143B</div><div class="mini-lbl">NYC in circulation</div></div>
-          <div class="mini-stat"><div class="mini-num">10+</div><div class="mini-lbl">Years of unbroken blocks</div></div>
+          <div class="mini-stat"><div class="mini-num">144B</div><div class="mini-lbl">NYC in circulation</div></div>
+          <div class="mini-stat"><div class="mini-num">12+</div><div class="mini-lbl">Years of unbroken blocks</div></div>
           <div class="mini-stat"><div class="mini-num">∞</div><div class="mini-lbl">Possible transactions</div></div>
         </div>
       </div>
@@ -503,8 +505,8 @@ body:has(a:hover,button:hover) .c-ring{width:56px;height:56px;background:color-m
         <div class="feat-icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
         </div>
-        <h3>Secure &amp; Anonymous</h3>
-        <p>Scrypt proof-of-work consensus. Fully decentralized — no central authority, no admin keys. Your transactions are private. Your coins are yours.</p>
+        <h3>Secure &amp; Decentralized</h3>
+        <p>Scrypt proof-of-work consensus. No central authority, no admin keys, and no sign-up to use it. Transactions are public on the blockchain. Your coins are yours.</p>
       </div>
     </div>
   </div>
@@ -522,14 +524,15 @@ body:has(a:hover,button:hover) .c-ring{width:56px;height:56px;background:color-m
         <tr><td>Block Time</td><td class="spec-hi">30 Seconds</td></tr>
         <tr><td>Transaction Fees</td><td class="spec-hi">Zero (Free)</td></tr>
         <tr><td>Recommended Confirmations</td><td>6 Blocks (~3 minutes)</td></tr>
-        <tr><td>Total Supply</td><td>~143.76 Billion NYC</td></tr>
+        <tr><td>Total Supply</td><td>~144.07 Billion NYC</td></tr>
         <tr><td>Consensus Mechanism</td><td>Proof-of-Work (PoW)</td></tr>
         <tr><td>Forked From</td><td>Litecoin / Bitcoin</td></tr>
         <tr><td>Genesis Block</td><td>March 6, 2014</td></tr>
         <tr><td>Network</td><td>Fully Decentralized / Open Source</td></tr>
-        <tr><td>Privacy</td><td>Anonymous Transactions</td></tr>
+        <tr><td>Privacy</td><td>Public ledger, no names attached. Private transactions (MWEB) are planned.</td></tr>
         <tr><td>Block Explorer</td><td><a href="https://explorer.paywith.nyc" target="_blank" style="color:var(--sky)">explorer.paywith.nyc</a></td></tr>
-        <tr><td>Source Code</td><td><a href="https://github.com/NewYorkCoinNYC/newyorkcoin" target="_blank" style="color:var(--sky)">github.com/NewYorkCoinNYC/newyorkcoin</a></td></tr>
+        <tr><td>Source Code</td><td><a href="https://github.com/jamesburrell2/newyorkcoin_v2" target="_blank" style="color:var(--sky)">github.com/jamesburrell2/newyorkcoin_v2</a></td></tr>
+        <tr><td>Electrum Server</td><td>electrum.paywith.nyc &middot; SSL 50002 &middot; WSS 50004</td></tr>
       </tbody>
     </table>
   </div>
@@ -543,21 +546,21 @@ body:has(a:hover,button:hover) .c-ring{width:56px;height:56px;background:color-m
     <p class="sec-sub">The community is actively building the next generation of NewYorkCoin — bringing it to feature parity with the latest Litecoin codebase and beyond.</p>
     <div class="up-grid">
       <div class="up-card">
-        <span class="up-tag tag-planned">In Development</span>
+        <span class="up-tag tag-planned">Planned</span>
         <h3>MimbleWimble Extension Blocks (MWEB)</h3>
-        <p>Porting Litecoin's flagship privacy upgrade to NewYorkCoin. MWEB introduces Confidential Transactions — hiding sender, receiver, and amounts from the public ledger while remaining fully verifiable on-chain. True financial privacy, finally available on NYC.</p>
+        <p>Porting Litecoin's flagship privacy upgrade to NewYorkCoin. MWEB introduces Confidential Transactions — hiding sender, receiver, and amounts from the public ledger while remaining fully verifiable on-chain. It is not active yet and cannot activate before block 15,000,000, around August 2028.</p>
         <span class="up-num">01</span>
       </div>
       <div class="up-card">
-        <span class="up-tag tag-planned">In Development</span>
+        <span class="up-tag tag-active">Released</span>
         <h3>Modern BIP Compliance</h3>
-        <p>Full modernization of the NYC codebase to support the latest Bitcoin Improvement Proposals — including SegWit, updated scripting capabilities, and hardened network security upgrades. NYC will be fully compatible with the modern Bitcoin and Litecoin ecosystem.</p>
+        <p>NewYorkCoin Core v2.1.1 brings NYC up to modern Bitcoin standards. SegWit activates at block 13,500,000, expected around the end of February 2027, so miners and node operators should update before then. Taproot can follow from block 14,000,000 at the earliest.</p>
         <span class="up-num">02</span>
       </div>
       <div class="up-card">
-        <span class="up-tag tag-planned">In Development</span>
+        <span class="up-tag tag-active">Available on Android</span>
         <h3>Coinomi-Style Multi-Coin Wallet</h3>
-        <p>A full-featured, non-custodial mobile and desktop wallet — built with NYC as the centerpiece, alongside support for major cryptocurrencies. Clean UX, hardware wallet support, and built-in exchange. Your keys. Your coins. One app.</p>
+        <p>OpenWallet v1.9.1 for Android is available now: non-custodial, with NYC as the centerpiece alongside Bitcoin, Litecoin, Dogecoin and more. Desktop and iOS versions, hardware wallet support and a built-in exchange are still to come. Your keys. Your coins.</p>
         <span class="up-num">03</span>
       </div>
       <div class="up-card">
@@ -606,25 +609,25 @@ body:has(a:hover,button:hover) .c-ring{width:56px;height:56px;background:color-m
   <div class="wrap">
     <p class="eyebrow reveal">Get Started</p>
     <h2 class="sec-title rl">Download a Wallet</h2>
-    <p class="sec-sub reveal">Official NewYorkCoin core wallets for all major platforms.</p>
+    <p class="sec-sub reveal">NewYorkCoin Core for Windows and Linux, and OpenWallet for Android.</p>
     <div class="wal-grid cg">
       <div class="wal-card cv">
         <div class="wal-os"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
         <h3>Windows</h3>
         <p>Full node wallet for Windows 10 &amp; 11. Sync the chain and start transacting in minutes.</p>
-        <a href="https://github.com/jamesburrell2/newyorkcoin_v2/releases" target="_blank" class="wal-link">Download <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v8M4 8l4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a href="https://github.com/jamesburrell2/newyorkcoin_v2/releases/tag/v2.1.1" target="_blank" class="wal-link">Download v2.1.1 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v8M4 8l4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
       <div class="wal-card cv">
         <div class="wal-os"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2v-4M9 21H5a2 2 0 0 1-2-2v-4m0 0h18"/></svg></div>
         <h3>macOS</h3>
-        <p>Native macOS wallet with full node support. Compatible with macOS 11 Big Sur and later.</p>
-        <a href="https://github.com/NewYorkCoinNYC/newyorkcoin/releases" target="_blank" class="wal-link">Download <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v8M4 8l4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <p>There is no ready-made macOS wallet for the current version yet. Developers can build it from source.</p>
+        <a href="https://github.com/jamesburrell2/newyorkcoin_v2/blob/nyc-core-v2.0/doc/build-osx.md" target="_blank" class="wal-link">Build instructions &#8599;</a>
       </div>
       <div class="wal-card cv">
         <div class="wal-os"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3L4 7l8 4 8-4-8-4zM4 12l8 4 8-4M4 17l8 4 8-4"/></svg></div>
         <h3>Linux</h3>
         <p>CLI daemon and GUI wallet for Ubuntu, Debian, Fedora, and major distributions.</p>
-        <a href="https://github.com/jamesburrell2/newyorkcoin_v2/releases" target="_blank" class="wal-link">Download <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v8M4 8l4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a href="https://github.com/jamesburrell2/newyorkcoin_v2/releases/tag/v2.1.1" target="_blank" class="wal-link">Download v2.1.1 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v8M4 8l4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
       <div class="wal-card cv">
         <div class="wal-os"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div>
@@ -651,7 +654,7 @@ body:has(a:hover,button:hover) .c-ring{width:56px;height:56px;background:color-m
         <div class="com-icon" style="background:#FF4500;color:#fff">🔴</div>
         <h3>Reddit</h3><p>r/NewYorkCoin — news &amp; community votes</p>
       </a>
-      <a href="https://github.com/NewYorkCoinNYC/newyorkcoin" target="_blank" rel="noopener" class="com-card cv">
+      <a href="https://github.com/jamesburrell2/newyorkcoin_v2" target="_blank" rel="noopener" class="com-card cv">
         <div class="com-icon" style="background:#24292e;color:#fff">⚙️</div>
         <h3>GitHub</h3><p>Open source — contribute, audit, fork</p>
       </a>
@@ -724,7 +727,7 @@ body:has(a:hover,button:hover) .c-ring{width:56px;height:56px;background:color-m
         <ul>
           <li><a href="https://discord.gg/newyorkcoin" target="_blank">Discord</a></li>
           <li><a href="https://reddit.com/r/NewYorkCoin" target="_blank">Reddit</a></li>
-          <li><a href="https://github.com/NewYorkCoinNYC/newyorkcoin" target="_blank">GitHub</a></li>
+          <li><a href="https://github.com/jamesburrell2/newyorkcoin_v2" target="_blank">GitHub</a></li>
           <li><a href="https://twitter.com/NewYorkCoinNYC" target="_blank">X / Twitter</a></li>
           <li><a href="/blog">Blog</a></li>
         </ul>
